@@ -151,7 +151,7 @@ public class ExampleController extends Controller {
 }
 ```
 
-#### Running the app
+### Running the app
 The App class is what finds and runs your screens. All you need to do is
 run the App#createAndStart method in your application's entry point.
 
