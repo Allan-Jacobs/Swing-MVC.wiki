@@ -1,5 +1,3 @@
-# Single Screen Application
-
 ### Before starting
 
 This tutorial will walk you through creating an app with Swing-MVC. Setup maven, and add the repo
